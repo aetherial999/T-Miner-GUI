@@ -44,11 +44,13 @@ global 10-minute timeout, T-Miner uses per-channel smart retries.
 
 ## Screenshots
 
-<!--
-  In the GitHub web editor, drag main.png and add_account.png here.
-  GitHub uploads them to its CDN and inserts the image links automatically,
-  so no screenshot files need to be stored in this repository.
--->
+<img width="1332" height="1053" alt="main" src="https://github.com/user-attachments/assets/2240978b-ac39-43a6-b6f0-5da0698b75b8" />
+
+<img width="702" height="972" alt="add_account" src="https://github.com/user-attachments/assets/20ec2b0a-54b1-489e-8b4f-be3a841d0f45" />
+
+<img width="902" height="692" alt="settings" src="https://github.com/user-attachments/assets/d8f18137-0b5a-44b9-886e-17bcb3e3ca52" />
+
+
 
 ## Features
 
