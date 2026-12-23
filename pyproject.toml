@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "t-miner-gui"
+version = "1.0"
+description = "T-Miner — мультиаккаунтный майнер канальных баллов Twitch с GUI"
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6-Essentials>=6.7",
+    "aiohttp>=3.10",
+    "aiohttp-socks>=0.9",
+    "certifi>=2024.2.2",
+]
+
+[project.scripts]
+t-miner = "gui.app:main"
+
+[tool.setuptools]
+packages = ["miner", "gui"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
