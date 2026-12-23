@@ -44,14 +44,24 @@ global 10-minute timeout, T-Miner uses per-channel smart retries.
 
 ## Screenshots
 
+
 <p align="center">
-  <img width="850" alt="T-Miner main window" src="https://github.com" />
+  <img width="850" alt="T-Miner main window" src="https://github.com/user-attachments/assets/85c9c0a5-09c5-4e3f-b138-ee5a6a947d68" />
 </p>
-<p align="center">
-  <img width="360" alt="T-Miner add account dialog" src="https://github.com" />
-  &nbsp;&nbsp;
-  <img width="470" alt="T-Miner settings window" src="https://github.com" />
-</p>
+
+<details>
+  <summary><b>Add Account dialog</b></summary>
+  <p align="center">
+    <img width="500" alt="T-Miner add account dialog" src="https://github.com/user-attachments/assets/2b8a127b-fff9-4aa2-affb-1b3118799dda" />
+  </p>
+</details>
+
+<details>
+  <summary><b>Settings window</b></summary>
+  <p align="center">
+    <img width="650" alt="T-Miner settings window" src="https://github.com/user-attachments/assets/70f30dfb-9b30-4314-880e-b8bf5dd60d62" />
+  </p>
+</details>
 
 
 
